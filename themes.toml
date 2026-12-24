@@ -1,0 +1,25 @@
+# Mono, twice: GitHub shows "dark" or "light" by the visitor's setting.
+#   bg       field              ink      brightest glyphs and headlines
+#   fg       body text          mute     labels
+#   faint    quiet glyphs       line     hairlines
+#   scan     scanline strength  board    strength of the circuit board behind the art
+
+[dark]
+bg = "#000000"
+ink = "#ffffff"
+fg = "#c4c4c4"
+mute = "#8c8c8c"
+faint = "#4f4f4f"
+line = "#2a2a2a"
+scan = 0.035
+board = 0.8
+
+[light]
+bg = "#fbfbfa"
+ink = "#0a0a0a"
+fg = "#3a3a3a"
+mute = "#6a6a6a"
+faint = "#b4b4b4"
+line = "#d9d9d7"
+scan = 0.03
+board = 0.8

@@ -1,0 +1,133 @@
+# Everything the profile says. Change it here, then run:  python3 studio/build.py
+# Colours live in themes.toml. Live numbers live in studio/data/stats.json (written by the workflow).
+
+[me]
+login = "xcycx"
+mark = "xCy"                      # three characters: left face, top face is the middle one, right face
+name = "xCy/cx"
+url = "https://xcy.cx/"
+line1 = "interactive systems"
+line2 = "live simulations"
+sub = "terminal-native interfaces"
+
+[[me.cells]]
+k = "focus"
+v = ["agentic runtimes · cli tooling", "live sims"]
+[[me.cells]]
+k = "stack"
+v = ["rust / typescript / effect", "next.js"]
+[[me.cells]]
+k = "status"
+v = ["shipping"]
+led = true
+
+# ── organisations ────────────────────────────────────────────────────────────
+# art: "void" (black hole) or "slop" (penguin in the noise)
+# Each one gets a card on the profile and its own page in orgs/<login>/profile.
+
+[[org]]
+login = "xcyOS"
+art = "void"
+line1 = "xcyOS"
+line2 = "void underneath."
+sub = "a void linux distro"
+url = "https://os.xcy.cx/"
+[[org.cells]]
+k = "base"
+v = ["void glibc", "runit · xbps"]
+[[org.cells]]
+k = "desktop"
+v = ["syndr compositor", "yarro shell"]
+[[org.cells]]
+k = "kernel"
+v = ["bore · thinlto -O3", "zen4 / zen5 builds"]
+[[org.cells]]
+k = "status"
+v = ["building"]
+led = true
+
+[[org]]
+login = "avoidableslop"
+art = "slop"
+line1 = "avoidable slop."
+line2 = "shipped anyway."
+sub = "sloppy vibe coded ideas"
+url = "https://github.com/avoidableslop"
+[[org.cells]]
+k = "input"
+v = ["vibes"]
+[[org.cells]]
+k = "output"
+v = ["slop, mostly", "avoidable"]
+[[org.cells]]
+k = "review"
+v = ["one penguin"]
+[[org.cells]]
+k = "status"
+v = ["nothing public yet"]
+led = true
+
+# ── project index ────────────────────────────────────────────────────────────
+# One row each, in this order. Every row is a link.
+
+[[project]]
+name = "xcyOS"
+say = "a void linux distribution that rolls back"
+tags = "void · runit · limine · rust"
+state = "building"
+url = "https://os.xcy.cx/"
+
+[[project]]
+name = "tokengraph"
+say = "what your ai coding tools use, drawn live on the gpu"
+tags = "rust · gpui · vulkan"
+state = "released"
+url = "https://xcy.cx/projects"
+
+[[project]]
+name = "kyber"
+say = "small matmul-free language models, trained at home"
+tags = "python · triton"
+state = "open"
+url = "https://github.com/xcycx/kyber-matmulfree"
+
+[[project]]
+name = "neo"
+say = "native hdr video player for hyprland"
+tags = "rust · vulkan video · pipewire"
+state = "plays films"
+url = "https://xcy.cx/projects"
+
+[[project]]
+name = "anomaly"
+say = "animated ascii, halftone, dither and retro effects"
+tags = "typescript · webgl2 · webgpu"
+state = "live"
+url = "https://anomaly.xcy.cx/"
+
+[[project]]
+name = "eve"
+say = "trading and intel terminal for eve online"
+tags = "next.js · webgl2 · webgpu"
+state = "live"
+url = "https://eve.xcy.cx/"
+
+# ── telemetry ────────────────────────────────────────────────────────────────
+
+[telemetry]
+owners = ["xcycx", "xcyOS"]       # public repositories of these count for languages
+languages = 5
+min_weeks = 14                    # the board grows with history, up to a year
+
+[[link]]
+name = "xcy.cx"
+url = "https://xcy.cx/"
+[[link]]
+name = "x"
+url = "https://x.com/_xcycx"
+[[link]]
+name = "youtube"
+url = "https://www.youtube.com/@xCy_cx"
+[[link]]
+name = "hugging face"
+url = "https://huggingface.co/xcylabs"

@@ -1,0 +1,3 @@
+assets/*.svg linguist-generated
+orgs/**/*.svg linguist-generated
+studio/fonts/*.woff2 binary
