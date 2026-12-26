@@ -20,6 +20,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-telemetry-dark.svg"><img src="assets/head-telemetry-light.svg" width="100%" alt="telemetry"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img src="assets/telemetry-light.svg" width="100%" alt="3,489 contributions in the last year, 55 active days, current streak 21 days, best 21, busiest day 483. Languages: Rust 90%, Shell 3%, Python 3%, TypeScript 1%, QML 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img src="assets/telemetry-light.svg" width="100%" alt="3,331 contributions in the last year, 56 active days, current streak 22 days, best 22, busiest day 487. Languages: TypeScript 42%, JavaScript 23%, Shell 15%, CSS 10%, Rust 6%"></picture>
 
 <p align="center"><sub><a href="https://xcy.cx/">xcy.cx</a> &nbsp;·&nbsp; <a href="https://x.com/_xcycx">x</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@xCy_cx">youtube</a> &nbsp;·&nbsp; <a href="https://huggingface.co/xcylabs">hugging face</a></sub></p>
