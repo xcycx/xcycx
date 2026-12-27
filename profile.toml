@@ -74,7 +74,7 @@ art = "lab"
 wide = true
 line1 = "tiny models."
 line2 = "trained at home."
-sub = "small, fast language models, trained and run on one graphics card"
+sub = "small, fast language models, trained at home"
 url = "https://github.com/xcyLabs"
 [[org.cells]]
 k = "weights"

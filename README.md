@@ -7,7 +7,7 @@
 <p align="center">
 <a href="https://github.com/xcyOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-xcyos-dark.svg"><img src="assets/org-xcyos-light.svg" width="49%" alt="xcyOS: a void linux distro"></picture></a>
 <a href="https://github.com/avoidableslop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-avoidableslop-dark.svg"><img src="assets/org-avoidableslop-light.svg" width="49%" alt="avoidableslop: sloppy vibe coded ideas"></picture></a>
-<a href="https://github.com/xcyLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-xcylabs-dark.svg"><img src="assets/org-xcylabs-light.svg" width="98.6%" alt="xcyLabs: small, fast language models, trained and run on one graphics card"></picture></a>
+<a href="https://github.com/xcyLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-xcylabs-dark.svg"><img src="assets/org-xcylabs-light.svg" width="98.6%" alt="xcyLabs: small, fast language models, trained at home"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-project-index-dark.svg"><img src="assets/head-project-index-light.svg" width="100%" alt="project index"></picture>

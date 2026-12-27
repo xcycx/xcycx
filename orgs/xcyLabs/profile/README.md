@@ -1,4 +1,4 @@
-<a href="https://github.com/xcyLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="xcyLabs: small, fast language models, trained and run on one graphics card"></picture></a>
+<a href="https://github.com/xcyLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="xcyLabs: small, fast language models, trained at home"></picture></a>
 
 | | |
 | :-- | :-- |
