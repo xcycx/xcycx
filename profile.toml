@@ -137,10 +137,10 @@ url = "https://github.com/xcyOS/endlessvoid"
 
 [[project]]
 name = "neo"
-say = "native hdr video player for hyprland"
+say = "native hdr video player for wayland"
 tags = "rust · vulkan video · pipewire"
 state = "plays films"
-url = "https://xcy.cx/projects"
+url = "https://github.com/xcyOS/neo"
 
 [[project]]
 name = "anomaly"
