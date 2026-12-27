@@ -59,13 +59,13 @@ k = "input"
 v = ["vibes"]
 [[org.cells]]
 k = "output"
-v = ["octo · tokengraph", "evevoid"]
+v = ["evevoid"]
 [[org.cells]]
 k = "review"
 v = ["one penguin"]
 [[org.cells]]
 k = "status"
-v = ["three apps public"]
+v = ["one app public"]
 led = true
 
 [[org]]
@@ -104,15 +104,15 @@ url = "https://os.xcy.cx/"
 name = "octo"
 say = "file manager and disk-usage analyser, drawn on the gpu"
 tags = "rust · gpui · vulkan"
-state = "open"
-url = "https://github.com/avoidableslop/octo"
+state = "private for now"
+url = "https://os.xcy.cx/"  # once it is public again: https://github.com/xcyOS/octo
 
 [[project]]
 name = "tokengraph"
 say = "what your ai coding tools use, drawn live on the gpu"
 tags = "rust · gpui · vulkan"
-state = "released"
-url = "https://github.com/avoidableslop/tokengraph"
+state = "private for now"
+url = "https://os.xcy.cx/"  # once it is public again: https://github.com/xcyOS/tokengraph
 
 [[project]]
 name = "igor-ai"
@@ -132,15 +132,15 @@ url = "https://github.com/avoidableslop/evevoid"
 name = "endlessvoid"
 say = "endless walls for an infinite canvas, and an ascii generator"
 tags = "rust · opengl es · glsl"
-state = "open"
-url = "https://github.com/xcyOS/endlessvoid"
+state = "private for now"
+url = "https://os.xcy.cx/"  # once it is public again: https://github.com/xcyOS/endlessvoid
 
 [[project]]
 name = "neo"
 say = "native hdr video player for wayland"
 tags = "rust · vulkan video · pipewire"
-state = "plays films"
-url = "https://github.com/xcyOS/neo"
+state = "private for now"
+url = "https://os.xcy.cx/"  # once it is public again: https://github.com/xcyOS/neo
 
 [[project]]
 name = "anomaly"
