@@ -37,13 +37,13 @@ k = "base"
 v = ["void glibc", "runit · xbps"]
 [[org.cells]]
 k = "desktop"
-v = ["syndr compositor", "yarro shell"]
+v = ["oxcyde", "xcywm + xcysh"]
 [[org.cells]]
 k = "kernel"
-v = ["bore · thinlto -O3", "zen4 / zen5 builds"]
+v = ["bore · thinlto -O3", "portable + zen 4/5"]
 [[org.cells]]
 k = "status"
-v = ["building"]
+v = ["0.1.0 · testing"]
 led = true
 
 [[org]]
@@ -58,13 +58,13 @@ k = "input"
 v = ["vibes"]
 [[org.cells]]
 k = "output"
-v = ["slop, mostly", "avoidable"]
+v = ["octo · tokengraph", "evevoid · igor-ai"]
 [[org.cells]]
 k = "review"
 v = ["one penguin"]
 [[org.cells]]
 k = "status"
-v = ["nothing public yet"]
+v = ["four apps public"]
 led = true
 
 # ── project index ────────────────────────────────────────────────────────────
@@ -74,22 +74,43 @@ led = true
 name = "xcyOS"
 say = "a void linux distribution that rolls back"
 tags = "void · runit · limine · rust"
-state = "building"
+state = "testing"
 url = "https://os.xcy.cx/"
+
+[[project]]
+name = "octo"
+say = "file manager and disk-usage analyser, drawn on the gpu"
+tags = "rust · gpui · vulkan"
+state = "open"
+url = "https://github.com/avoidableslop/octo"
 
 [[project]]
 name = "tokengraph"
 say = "what your ai coding tools use, drawn live on the gpu"
 tags = "rust · gpui · vulkan"
 state = "released"
-url = "https://xcy.cx/projects"
+url = "https://github.com/avoidableslop/tokengraph"
 
 [[project]]
-name = "kyber"
+name = "igor-ai"
 say = "small matmul-free language models, trained at home"
-tags = "python · triton"
+tags = "rust · c · cuda"
 state = "open"
-url = "https://github.com/xcycx/kyber-matmulfree"
+url = "https://github.com/avoidableslop/igor-ai"
+
+[[project]]
+name = "evevoid"
+say = "eve online market, industry and intel desks as a native app"
+tags = "rust · vulkan · wayland"
+state = "open"
+url = "https://github.com/avoidableslop/evevoid"
+
+[[project]]
+name = "endlessvoid"
+say = "endless walls for an infinite canvas, and an ascii generator"
+tags = "rust · opengl es · glsl"
+state = "open"
+url = "https://github.com/xcyOS/endlessvoid"
 
 [[project]]
 name = "neo"
@@ -115,7 +136,7 @@ url = "https://eve.xcy.cx/"
 # ── telemetry ────────────────────────────────────────────────────────────────
 
 [telemetry]
-owners = ["xcycx", "xcyOS"]       # public repositories of these count for languages
+owners = ["xcycx", "xcyOS", "avoidableslop"]  # public repositories of these count for languages
 languages = 5
 min_weeks = 14                    # the board grows with history, up to a year
 

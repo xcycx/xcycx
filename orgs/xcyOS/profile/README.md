@@ -2,13 +2,13 @@
 
 | | |
 | :-- | :-- |
-| [**kernel**](https://github.com/xcyOS/kernel) | the recipe of a tuned Void kernel: CachyOS tree, BORE, clang ThinLTO |
-| [**syndr**](https://github.com/xcyOS/syndr) | infinite-canvas Wayland compositor: the display is a camera |
-| [**yarro**](https://github.com/xcyOS/yarro) | the desktop shell, drawn by itself in Rust |
-| [**apps**](https://github.com/xcyOS/apps) | files, viewer, player and screenshots, no toolkit |
-| [**login**](https://github.com/xcyOS/login) | the greetd login screen |
-| [**pkgs**](https://github.com/xcyOS/pkgs) | the xbps-src templates xcyOS adds to Void |
-| [**infra**](https://github.com/xcyOS/infra) | how an image is made |
+| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
+| [**kernel**](https://github.com/xcyOS/kernel) | the recipe of the two tuned kernels: CachyOS tree, BORE, clang ThinLTO |
+| [**infra**](https://github.com/xcyOS/infra) | the tool that builds the install image |
+| [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |
+| [**xcygui-oxcyde**](https://github.com/xcyOS/xcygui-oxcyde) | a UI toolkit for Wayland programs in Rust, in the look of the desktop |
+| [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | endless walls for the infinite canvas, and an ASCII generator |
+| [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |
 | [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx/) |
 
-<sub>syndr is a fork of [driftwm](https://github.com/malbiruk/driftwm); yarro of [Neri](https://github.com/HamzaAkramv15/neri), itself a fork of [Yami](https://github.com/Trendorin/yami). Their authors did the groundwork.</sub>
+<sub>The compositor builds on [driftwm](https://github.com/malbiruk/driftwm), the shell on [neri](https://github.com/HamzaAkramv15/neri) and [yami](https://github.com/Trendorin/yami). Their authors did the groundwork.</sub>
