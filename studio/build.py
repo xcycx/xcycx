@@ -71,26 +71,28 @@ def org_art(o, w, h, scale, n, side):
     cols, rows = round(w / (CW * scale)), round(h / (CH * scale))
     if o["art"] == "void":
         return art.void(cols, rows, n)
+    if o["art"] == "lab":
+        return art.lab(cols, rows, n)
     return art.slop(cols, rows, n, (int(cols * side) - 24, max(1, (rows - 34) // 2)))
 
 
 def org(o):
     login = o["login"]
     label = f'{login}: {o["sub"]}'
-    ch, ah = 296, 214                          # the card
-    s = .72
-    small = org_art(o, 432, ah, s, 40, .5)
+    wide = o.get("wide", False)
+    cw, ch, ah, s = (W, 232, 150, 1) if wide else (432, 296, 214, .72)    # the card
+    small = org_art(o, cw, ah, s, 40, .5)
 
     def card(th):
         css, body = film(small, 0, 0, 8, "f")
         led = next((c for c in o["cells"] if c.get("led")), None)
         state = led["v"][0] if led else ""
-        return sheet(th, 432, ch, label, f'<g transform="scale({s})">{body}</g>'
-                     f'<rect y="{ah}" width="432" height="{ch - ah}" fill="{th["bg"]}"/><path class="ln" d="M0 {ah + .5}H432"/>'
+        return sheet(th, cw, ch, label, f'<g transform="scale({s})">{body}</g>'
+                     f'<rect y="{ah}" width="{cw}" height="{ch - ah}" fill="{th["bg"]}"/><path class="ln" d="M0 {ah + .5}H{cw}"/>'
                      f'<text class="sans" x="18" y="{ah + 36}" font-size="25" fill="{th["ink"]}">{escape(login)}</text>'
                      f'<text x="18" y="{ah + 60}" font-size="13" fill="{th["mute"]}">{escape(o["sub"])}</text>'
-                     f'<text x="414" y="{ah + 60}" font-size="12" text-anchor="end" fill="{th["fg"]}">{escape(state)}</text>'
-                     f'<rect class="led" x="{414 - len(state) * 7.2 - 14:.1f}" y="{ah + 52}" width="6" height="6"/>',
+                     f'<text x="{cw - 18}" y="{ah + 60}" font-size="12" text-anchor="end" fill="{th["fg"]}">{escape(state)}</text>'
+                     f'<rect class="led" x="{cw - 18 - len(state) * 7.2 - 14:.1f}" y="{ah + 52}" width="6" height="6"/>',
                      css, ("geist-mono", "geist"))
     emit(f"assets/org-{login.lower()}", card)
 
@@ -105,7 +107,7 @@ def org(o):
         css, body = film(big, ox, 0, 10 if o["art"] == "void" else 8, "f")
         bcss, bg = board(th, W, art_h, len(login), (W * side - 40, art_h / 2, 400, 300)) if o["art"] == "void" else ("", "")
         fade = (f'<defs><linearGradient id="fd"><stop offset=".18" stop-color="{th["bg"]}" stop-opacity=".94"/><stop offset=".56" stop-color="{th["bg"]}" stop-opacity="0"/></linearGradient></defs>'
-                f'<rect width="{W}" height="{art_h}" fill="url(#fd)"/>') if o["art"] == "slop" else ""
+                f'<rect width="{W}" height="{art_h}" fill="url(#fd)"/>') if o["art"] != "void" else ""
         return sheet(th, W, H, label, bg + body + fade +
                      f'<text class="hud" x="28" y="34" fill="{th["mute"]}">{escape(login.upper() if login.islower() else login)}</text>'
                      f'<text class="sans" x="26" y="184" font-size="52" fill="{th["ink"]}">{escape(o["line1"])}</text>'
@@ -235,7 +237,7 @@ def readme(hero_alt, org_alts, tele_alt):
     link = lambda url, inner: f'<a href="{url}">{inner}</a>'
     L = ["<!-- Written by studio/build.py from profile.toml. Edit that, not this. -->", "",
          link(ME["url"], picture("assets/hero", hero_alt)), "", head(1, "organisations"), "", '<p align="center">']
-    L += [link(f'https://github.com/{o["login"]}', picture(f'assets/org-{o["login"].lower()}', a, "49%")) for o, a in zip(CFG["org"], org_alts)]
+    L += [link(f'https://github.com/{o["login"]}', picture(f'assets/org-{o["login"].lower()}', a, "98.6%" if o.get("wide") else "49%")) for o, a in zip(CFG["org"], org_alts)]
     L += ["</p>", "", head(2, "project index"), ""]
     L += [link(p["url"], picture(f'assets/project-{p["name"].lower()}', f'{p["name"]}: {p["say"]} ({p["state"]})')) for p in CFG["project"]]
     L += ["", head(3, "telemetry"), "", picture("assets/telemetry", tele_alt), "",

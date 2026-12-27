@@ -1,4 +1,4 @@
-"""The four moving drawings, each a list of character grids that loops without a seam."""
+"""The five moving drawings, each a list of character grids that loops without a seam."""
 import math
 import random
 from pathlib import Path
@@ -190,6 +190,36 @@ def void(cols, rows, n=60, scale=1.0):
                     continue
                 if b > .07:
                     g.put(x, y, ramp[min(10, 1 + int(b * 9))], 3 if b > .72 else 2 if b > .42 else 1 if b > .2 else 0)
+        frames.append(g)
+    return frames
+
+
+def lab(cols, rows, n=60):
+    """A layer of ternary weights, +, 0 and -, that keeps learning: the field settles into new shapes while a read head runs over it."""
+    rnd = random.Random(11)
+    grain = [[rnd.uniform(-.34, .34) for _ in range(cols)] for _ in range(rows)]
+    frames = []
+    for f in range(n):
+        t = f / n
+        g = Grid(cols, rows)
+        c1, s1 = math.cos(TAU * t), math.sin(TAU * t)
+        head = t * cols
+        for y in range(rows):
+            for x in range(cols):
+                u, v = x * .085, y * .17
+                wx = u + .8 * math.sin(v * 1.2 + c1) + .3 * math.sin(u * 1.7 - s1)
+                wy = v + .8 * math.cos(u * .9 + s1)
+                w = math.sin(wx * 1.5) * math.cos(wy * 1.6) + .45 * math.sin(wx * .7 - wy * 2.1) + grain[y][x]
+                back = (head - x) % cols                  # cells since the read head passed
+                lit = 1 if back < 9 else 0
+                if back < 1:
+                    g.put(x, y, "#", 3)
+                elif w > .42:
+                    g.put(x, y, "+", min(3, (2 if w > .8 else 1) + lit))
+                elif w < -.42:
+                    g.put(x, y, "-", min(3, (2 if w < -.8 else 1) + lit))
+                elif (x + y) % 2 == 0:
+                    g.put(x, y, "0" if lit else "·", lit)
         frames.append(g)
     return frames
 

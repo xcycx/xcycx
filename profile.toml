@@ -22,7 +22,8 @@ v = ["shipping"]
 led = true
 
 # ── organisations ────────────────────────────────────────────────────────────
-# art: "void" (black hole) or "slop" (penguin in the noise)
+# art: "void" (black hole), "slop" (penguin in the noise) or "lab" (ternary weights, learning)
+# wide = true gives the card a row of its own.
 # Each one gets a card on the profile and its own page in orgs/<login>/profile.
 
 [[org]]
@@ -58,13 +59,35 @@ k = "input"
 v = ["vibes"]
 [[org.cells]]
 k = "output"
-v = ["octo · tokengraph", "evevoid · igor-ai"]
+v = ["octo · tokengraph", "evevoid"]
 [[org.cells]]
 k = "review"
 v = ["one penguin"]
 [[org.cells]]
 k = "status"
-v = ["four apps public"]
+v = ["three apps public"]
+led = true
+
+[[org]]
+login = "xcyLabs"
+art = "lab"
+wide = true
+line1 = "tiny models."
+line2 = "trained at home."
+sub = "small, fast language models, trained and run on one graphics card"
+url = "https://github.com/xcyLabs"
+[[org.cells]]
+k = "weights"
+v = ["-1 · 0 · +1", "no matmul"]
+[[org.cells]]
+k = "training"
+v = ["258k tok/s at 48M", "36k tok/s at 370M"]
+[[org.cells]]
+k = "inference"
+v = ["4.5k tok/s, one stream", "107k tok/s, 256 streams"]
+[[org.cells]]
+k = "status"
+v = ["igor-ai · open"]
 led = true
 
 # ── project index ────────────────────────────────────────────────────────────
@@ -96,7 +119,7 @@ name = "igor-ai"
 say = "small matmul-free language models, trained at home"
 tags = "rust · c · cuda"
 state = "open"
-url = "https://github.com/avoidableslop/igor-ai"
+url = "https://github.com/xcyLabs/igor-ai"
 
 [[project]]
 name = "evevoid"
@@ -136,7 +159,7 @@ url = "https://eve.xcy.cx/"
 # ── telemetry ────────────────────────────────────────────────────────────────
 
 [telemetry]
-owners = ["xcycx", "xcyOS", "avoidableslop"]  # public repositories of these count for languages
+owners = ["xcycx", "xcyOS", "xcyLabs", "avoidableslop"]  # public repositories of these count for languages
 languages = 5
 min_weeks = 14                    # the board grows with history, up to a year
 
