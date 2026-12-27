@@ -2,7 +2,7 @@
 
 | | |
 | :-- | :-- |
-| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
+| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages |
 | [**kernel**](https://github.com/xcyOS/kernel) | the recipe of the two tuned kernels: CachyOS tree, BORE, clang ThinLTO |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the install image |
 | [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |
